@@ -1,4 +1,4 @@
-These are notes and guidelines for React code for these repos. And, it's not just about what to do, it's about why we've decided to do it that way. And, it's all open to discussion and revision.
+These are notes and guidelines for React code for these repos. And, it's not just about what to do, it's about why we've decided to do it that way. And, it's all open to discussion and continuous improvement.
 
 
 **my-component.js**
