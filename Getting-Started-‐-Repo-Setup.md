@@ -59,24 +59,24 @@ function setupNvs {
 }
 setupNvs
 ```
-In either environment also add this to the file
-```bash
-export NODE_ENV=development
-export NPM_PROJECT=repo-name # put the repo name here, like civil-pursuit not the letters repo-name
-```
-
-Save the file, open a terminal window. Then try `nvs --version`. If you get a version like 1.7.0 all is good.
-
-After you have nvs running, create or add this to the bottom of your .bashrc file.
+Then in either environment also add these lines to the bottom of the file
 
 ```bash
 # get the node version and use NVS to install and switch to it
 export NODE_VERSION=`cat .nvmrc`
 nvs add $NODE_VERSION
 source nvs.sh use $NODE_VERSION
-```
 
-Then save the file, close the terminal window, and open a new one. It should look like this the first time:
+# required so optional dependencies for testing like storybook will be installed
+export NODE_ENV=development
+
+# put the repo name here, like civil-pursuit not the letters repo-name
+export NPM_PROJECT=repo-name 
+
+# ENV variables to set in the browser based on setting in the server
+export BROWSER_ENV="NODE_ENV,HOSTNAME"
+```
+Then save the file, open a terminal window. It should look like this the first time:
 
 ```bash
 Downloading [##############################################################################################################################################################################################################################################################] 100%
