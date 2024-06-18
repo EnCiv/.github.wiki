@@ -1,5 +1,3 @@
-# Contributing
-
 Before you start coding, please review the [React Component guidelines and notes](https://github.com/EnCiv/.github/wiki/React-Coding-and-Style-Guidelines).
 
 If you are not already, get on the [slack workspace](https://enciv.slack.com) by filling out this [form](https://docs.google.com/forms/d/e/1FAIpQLSee58BUiy12dtloG9pLITsELcNldIwXcEtCotV9r95BZJSIVA/viewform?usp=sf_link) and then getting the link it provides after submission to go to join slack.
